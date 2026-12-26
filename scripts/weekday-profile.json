@@ -1,0 +1,54 @@
+[
+[
+{"print":"ac6dc923bc67","rows":4,"cols":4,"tiles":16,"wild":2,"wilds":"×2 ×2","traps":0.813,"risky":14,"openings":30,"safeOpenings":0.133,"final":64,"ones":0.25},
+{"print":"eecca03e7892","rows":4,"cols":4,"tiles":16,"wild":4,"wilds":"×2 ×2 ×4 ×4","traps":0.829,"risky":14,"openings":28,"safeOpenings":0.107,"final":512,"ones":0.188},
+{"print":"7702e14c9c9b","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.556,"risky":7,"openings":8,"safeOpenings":0.375,"final":32,"ones":0.444},
+{"print":"9213320bb8af","rows":4,"cols":4,"tiles":14,"wild":0,"wilds":"","traps":0.615,"risky":12,"openings":16,"safeOpenings":0.375,"final":64,"ones":0.286},
+{"print":"9ec615dbd4ba","rows":4,"cols":4,"tiles":12,"wild":0,"wilds":"","traps":0.631,"risky":10,"openings":14,"safeOpenings":0.286,"final":32,"ones":0.667}
+],
+[
+{"print":"89d5990423aa","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.617,"risky":7,"openings":6,"safeOpenings":0.333,"final":32,"ones":0.222},
+{"print":"1da558b1f1f1","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.602,"risky":7,"openings":14,"safeOpenings":0.286,"final":16,"ones":0.667},
+{"print":"ca51a423f5af","rows":3,"cols":3,"tiles":9,"wild":1,"wilds":"×2","traps":0.724,"risky":7,"openings":14,"safeOpenings":0.214,"final":32,"ones":0.222},
+{"print":"d8888acd604c","rows":4,"cols":4,"tiles":15,"wild":0,"wilds":"","traps":0.621,"risky":13,"openings":18,"safeOpenings":0.333,"final":32,"ones":0.533},
+{"print":"420e49fc6006","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.61,"risky":7,"openings":10,"safeOpenings":0.3,"final":16,"ones":0.444}
+],
+[
+{"print":"930da8f42bb8","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.456,"risky":7,"openings":6,"safeOpenings":0.5,"final":128,"ones":0.222},
+{"print":"f1dafe660524","rows":4,"cols":4,"tiles":14,"wild":0,"wilds":"","traps":0.571,"risky":12,"openings":14,"safeOpenings":0.429,"final":128,"ones":0.143},
+{"print":"68e5177a4ef5","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.582,"risky":7,"openings":10,"safeOpenings":0.5,"final":16,"ones":0.444},
+{"print":"b56bbc878781","rows":3,"cols":3,"tiles":9,"wild":1,"wilds":"×4","traps":0.713,"risky":7,"openings":12,"safeOpenings":0.167,"final":32,"ones":0.444},
+{"print":"b47a4c48eaeb","rows":4,"cols":3,"tiles":12,"wild":0,"wilds":"","traps":0.584,"risky":10,"openings":16,"safeOpenings":0.438,"final":32,"ones":0.5}
+],
+[
+{"print":"6eb8033c6bbf","rows":3,"cols":3,"tiles":9,"wild":0,"wilds":"","traps":0.616,"risky":7,"openings":8,"safeOpenings":0.25,"final":32,"ones":0.444},
+{"print":"3257b0a88320","rows":3,"cols":3,"tiles":9,"wild":1,"wilds":"×4","traps":0.741,"risky":7,"openings":12,"safeOpenings":0.167,"final":64,"ones":0.222},
+{"print":"a94e207bb435","rows":3,"cols":3,"tiles":9,"wild":2,"wilds":"+2 +2","traps":0.736,"risky":7,"openings":18,"safeOpenings":0.167,"final":24,"ones":0.333},
+{"print":"6e08d2661d76","rows":3,"cols":3,"tiles":9,"wild":1,"wilds":"×2","traps":0.759,"risky":7,"openings":16,"safeOpenings":0.188,"final":32,"ones":0.444},
+{"print":"9c740c4fc70d","rows":4,"cols":4,"tiles":12,"wild":2,"wilds":"×4 ×4","traps":0.773,"risky":10,"openings":22,"safeOpenings":0.182,"final":64,"ones":0.25},
+{"print":"d34c7fe2c28e","rows":5,"cols":4,"tiles":20,"wild":0,"wilds":"","traps":0.69,"risky":18,"openings":20,"safeOpenings":0.3,"final":128,"ones":0.3}
+],
+[
+{"print":"778feead8edf","rows":3,"cols":3,"tiles":8,"wild":2,"wilds":"×2 ×2","traps":0.685,"risky":6,"openings":14,"safeOpenings":0.214,"final":32,"ones":0.375},
+{"print":"25584f1a0eb2","rows":3,"cols":3,"tiles":9,"wild":2,"wilds":"×4 ×4","traps":0.685,"risky":7,"openings":10,"safeOpenings":0.2,"final":128,"ones":0.111},
+{"print":"20de8ef73ad5","rows":3,"cols":3,"tiles":8,"wild":3,"wilds":"+2 +2 +2","traps":0.789,"risky":6,"openings":18,"safeOpenings":0.111,"final":20,"ones":0.25},
+{"print":"564d915e77b4","rows":4,"cols":4,"tiles":16,"wild":0,"wilds":"","traps":0.647,"risky":14,"openings":20,"safeOpenings":0.25,"final":64,"ones":0.375},
+{"print":"6e0dc0ae8cd2","rows":4,"cols":3,"tiles":12,"wild":2,"wilds":"×4 ×4","traps":0.711,"risky":10,"openings":22,"safeOpenings":0.318,"final":128,"ones":0.417},
+{"print":"cb0451c291e4","rows":5,"cols":5,"tiles":25,"wild":0,"wilds":"","traps":0.697,"risky":23,"openings":32,"safeOpenings":0.281,"final":256,"ones":0.32}
+],
+[
+{"print":"906ba78d6ab0","rows":3,"cols":3,"tiles":9,"wild":1,"wilds":"×2","traps":0.791,"risky":7,"openings":12,"safeOpenings":0.167,"final":128,"ones":0.222},
+{"print":"e9c2eab756d4","rows":4,"cols":4,"tiles":16,"wild":0,"wilds":"","traps":0.63,"risky":14,"openings":14,"safeOpenings":0.286,"final":512,"ones":0.375},
+{"print":"ee23791a2089","rows":4,"cols":4,"tiles":16,"wild":0,"wilds":"","traps":0.691,"risky":14,"openings":18,"safeOpenings":0.278,"final":64,"ones":0.375},
+{"print":"221bb3b772f8","rows":4,"cols":4,"tiles":14,"wild":0,"wilds":"","traps":0.686,"risky":12,"openings":32,"safeOpenings":0.25,"final":16,"ones":0.857},
+{"print":"95d8200f64da","rows":4,"cols":3,"tiles":12,"wild":3,"wilds":"+2 +2 +2","traps":0.806,"risky":10,"openings":26,"safeOpenings":0.154,"final":26,"ones":0.25},
+{"print":"8c2649872f66","rows":4,"cols":4,"tiles":14,"wild":2,"wilds":"×2 ×2","traps":0.758,"risky":12,"openings":24,"safeOpenings":0.167,"final":64,"ones":0.357}
+],
+[
+{"print":"c57c7fdf13f5","rows":4,"cols":4,"tiles":16,"wild":0,"wilds":"","traps":0.629,"risky":14,"openings":12,"safeOpenings":0.25,"final":1024,"ones":0.375},
+{"print":"ce1226c245ba","rows":4,"cols":4,"tiles":14,"wild":2,"wilds":"×4 ×4","traps":0.782,"risky":12,"openings":24,"safeOpenings":0.125,"final":128,"ones":0.357},
+{"print":"b65e3c6c8cf3","rows":4,"cols":4,"tiles":13,"wild":4,"wilds":"+2 +2 +2 +2","traps":0.892,"risky":11,"openings":34,"safeOpenings":0.088,"final":100,"ones":0.308},
+{"print":"d7e31e1bc1c2","rows":4,"cols":4,"tiles":16,"wild":2,"wilds":"×2 ×2","traps":0.854,"risky":14,"openings":30,"safeOpenings":0.133,"final":128,"ones":0.375},
+{"print":"83f527102fd9","rows":4,"cols":4,"tiles":16,"wild":4,"wilds":"×2 ×2 ×4 ×4","traps":0.767,"risky":14,"openings":26,"safeOpenings":0.154,"final":256,"ones":0.063}
+]
+]

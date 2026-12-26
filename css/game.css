@@ -1,0 +1,120 @@
+/* Sumbreak: solid blocks that deepen in colour as they double. */
+
+:root {
+  --page: #f7f2e2;
+  --board: #ebe2c8;
+  --ink: #33210a;
+  --soft: #715d3e;
+  --accent: #7d4a00;
+  --on-accent: #ffffff;
+  --hollow: #ded2b2;
+  --wild: #33210a;
+  --on-wild: #ffe28a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1f1a10;
+    --board: #2e2718;
+    --ink: #f8efd8;
+    --soft: #c3b28d;
+    --accent: #ffc84a;
+    --on-accent: #33210a;
+    --hollow: #3a3220;
+    --wild: #f8efd8;
+    --on-wild: #33210a;
+    --error: #ff9486;
+  }
+}
+
+.board {
+  grid-template: repeat(var(--rows), minmax(0, 1fr)) / repeat(var(--cols), minmax(0, 1fr));
+  aspect-ratio: var(--cols) / var(--rows);
+  padding: 4px;
+  background: var(--board);
+  container-type: inline-size;
+  touch-action: none;
+}
+
+.cell { position: relative; min-width: 0; min-height: 0; cursor: grab; }
+.cell.empty { cursor: default; }
+.cell.empty::before { content: ''; position: absolute; inset: 4px; border-radius: 10px; background: var(--hollow); }
+.cell:focus-visible { outline-offset: -2px; z-index: 3; }
+
+.tile {
+  position: absolute;
+  inset: 4px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  font-size: calc(44cqw / var(--cols));
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  transition: transform 120ms ease;
+}
+.tile[data-digits='3'] { font-size: calc(36cqw / var(--cols)); }
+.tile[data-digits='4'] { font-size: calc(28cqw / var(--cols)); }
+.tile.landed { animation: land 240ms ease-out; }
+@keyframes land { 40% { transform: scale(1.12); } }
+
+/* Wildcards are round, so they stand apart from every number. */
+.tile.wild { inset: 9%; border-radius: 50%; background: var(--wild); color: var(--on-wild); font-size: calc(32cqw / var(--cols)); }
+
+.cell.dragging { z-index: 4; }
+.cell.dragging .tile { transition: none; }
+.cell.picked .tile { transform: scale(0.9); outline: 4px solid var(--ink); outline-offset: 2px; }
+.cell.open .tile, .cell.under .tile { outline: 4px solid var(--ink); outline-offset: -4px; }
+.cell.under .tile { transform: scale(1.06); }
+.cell.from .tile, .cell.to .tile { outline: 4px solid var(--ink); outline-offset: -4px; }
+.cell.from .tile { animation: nudge 900ms ease-in-out infinite; }
+@keyframes nudge { 50% { transform: scale(0.9); } }
+
+.board.won .tile { animation: hop 480ms ease-in-out; }
+
+.a0 { background: #fff1bf; color: #33210a; }
+.a1 { background: #ffd84d; color: #33210a; }
+.a2 { background: #ffb02e; color: #33210a; }
+.a3 { background: #f5873a; color: #33210a; }
+.a4 { background: #d9532b; color: #ffffff; }
+.a5 { background: #b2363f; color: #ffffff; }
+.a6 { background: #872c58; color: #ffffff; }
+.a7 { background: #5c2f78; color: #ffffff; }
+.a8 { background: #383b87; color: #ffffff; }
+.a9 { background: #1d5080; color: #ffffff; }
+.a10 { background: #125c59; color: #ffffff; }
+.b0 { background: #dcefb4; color: #33210a; }
+.b1 { background: #a8d56c; color: #33210a; }
+.b2 { background: #6fae4a; color: #33210a; }
+.b3 { background: #3e7c3b; color: #ffffff; }
+.b4 { background: #255a30; color: #ffffff; }
+.c0 { background: #cde5f6; color: #33210a; }
+.c1 { background: #8fc6ea; color: #33210a; }
+.c2 { background: #4f9ccf; color: #33210a; }
+.c3 { background: #2a6fa3; color: #ffffff; }
+.c4 { background: #1c4d78; color: #ffffff; }
+.d0 { background: #e3dcd3; color: #33210a; }
+.d1 { background: #c5b8a8; color: #33210a; }
+.d2 { background: #9c8c79; color: #33210a; }
+.d3 { background: #6e6051; color: #ffffff; }
+.d4 { background: #4d4237; color: #ffffff; }
+
+.win { flex-wrap: wrap; }
+.win-text { flex-basis: 100%; }
+.win .primary { flex: 1; }
+
+@media (min-width: 900px), (orientation: landscape) and (max-height: 560px) {
+  .board { width: calc(min(100dvh - 48px, 100vw - 340px, 640px) * var(--fit)); }
+}
+@media (max-width: 899px) and (orientation: portrait) {
+  .board { width: min(100%, max(240px, calc((100dvh - 300px) * var(--fit)))); }
+}
+
+/* Rules pictures */
+.r-t { font-size: 17px; font-weight: 800; text-anchor: middle; fill: #33210a; }
+.r-1 { fill: #ffd84d; }
+.r-2 { fill: #ffb02e; }
+.r-wild { fill: var(--wild); }
+.r-on-wild { fill: var(--on-wild); }
+.r-gap { fill: var(--hollow); }
+.r-arrow { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
